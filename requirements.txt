@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+python-docx
+google-generativeai
+python-dotenv
+protobuf<5.0.0
